@@ -1,0 +1,6 @@
+# Payments owns the code; Platform owns agent configuration and CI.
+*                     @opscheck-anycompany-demo/payments
+/.claude/             @opscheck-anycompany-demo/platform
+/CLAUDE.md            @opscheck-anycompany-demo/platform
+/.github/             @opscheck-anycompany-demo/platform
+/CODEOWNERS           @opscheck-anycompany-demo/platform

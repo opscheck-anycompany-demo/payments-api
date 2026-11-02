@@ -1,0 +1,14 @@
+name: deploy
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    # The production environment needs a reviewer's approval and only accepts protected branches.
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh scripts/deploy.sh
